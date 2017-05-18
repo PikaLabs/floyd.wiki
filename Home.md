@@ -1,3 +1,5 @@
 * [1 整体结构](https://github.com/baotiao/floyd/wiki/1-%E6%95%B4%E4%BD%93%E7%BB%93%E6%9E%84)
 * [2 Proto定义](https://github.com/baotiao/floyd/wiki/2-Proto%E5%AE%9A%E4%B9%89)
-* [3 file log design](https://github.com/baotiao/floyd/wiki/3-file_log-design)
+* [3 file log design](https://github.com/Qihoo360/floyd/wiki/3-file_log-design)
+* [4 功能测试](https://github.com/Qihoo360/floyd/wiki/4-Floyd%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95)
+* [5 性能测试](https://github.com/Qihoo360/floyd/wiki/5-%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95)
