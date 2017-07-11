@@ -3,6 +3,7 @@
 * 编译安装
 * [API介绍和使用](https://github.com/Qihoo360/floyd/wiki/API%E4%BB%8B%E7%BB%8D%E4%B8%8E%E4%BD%BF%E7%94%A8)
 * Example FloydServer
+* [配合Zeppelin升级](https://github.com/Qihoo360/floyd/wiki/%E9%85%8D%E5%90%88Zeppelin%E5%8D%87%E7%BA%A7)
 ## 设计与实现
 * [整体结构](https://github.com/Qihoo360/floyd/wiki/1-%E6%95%B4%E4%BD%93%E7%BB%93%E6%9E%84)
 * [FileLog设计](https://github.com/Qihoo360/floyd/wiki/3-file_log-design)
