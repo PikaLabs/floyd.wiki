@@ -16,9 +16,11 @@
     - Meta升级工具 update_old2rock：把0.3.0的meta/log/(000.floyd.log manifest)转为0.5.0的meta/data/
          * `./update_old2rock -i /data1/m1/log -o /data1/m1/data` 
          *  注意使用的是0.3的m1/log/目录，转为0.5.0的data
+         *  src目录：`floyd/tools/floyd_upgrade`
     - Meta升级工具 update_nemo2rock：把0.4.0 meta/data/)转为0.5.0的meta/data/
          * `./update_nemo2rock -i /data1/m1/data -o /data1/m1/data`
          *  注意使用的是0.4.0的m1/data目录，直接转为0.5.0的data；
+         *  src目录：`floyd/tools/floyd_upgrade_0.4.0`
     - 检查工具（不同版本的zeppelin/src/meta/）：
         * check_meta_leveldb: 0.3.x版本 meta/log/data 解析工具 `./check_meta_leveldb `
         * check_meta_nemorock: 0.4.0版本 meta/log/data 解析工具  `./check_meta_nemorock`
