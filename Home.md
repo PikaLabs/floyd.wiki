@@ -16,6 +16,7 @@
 
 ## 文章介绍
 * [关于一致性协议和分布式锁](http://baotiao.github.io/2017/09/12/distributed-lock/)
+* [Chubby的锁服务](http://catkang.github.io/2017/09/29/chubby.html)
 
 ## TODO
 * [floyd todo](https://github.com/Qihoo360/floyd/wiki/floyd-todo)
