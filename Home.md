@@ -13,6 +13,7 @@
 * [功能测试](https://github.com/Qihoo360/floyd/wiki/4-Floyd%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95)
 * [性能测试](https://github.com/Qihoo360/floyd/wiki/5-%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95)
 * [jepsen](https://github.com/gaodq/jepsen)
+* [read_bench](https://github.com/Qihoo360/floyd/wiki/read_bench)
 
 ## 文章介绍
 * [关于一致性协议和分布式锁](http://baotiao.github.io/2017/09/12/distributed-lock/)
